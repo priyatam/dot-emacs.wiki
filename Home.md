@@ -1,0 +1,1 @@
+Welcome to my emacs configuration, and a gentle introduction to Emacs.
